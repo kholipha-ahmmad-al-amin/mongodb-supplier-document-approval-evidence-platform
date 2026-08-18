@@ -4,4 +4,4 @@
 - [x] Add success, validation, authorization, conflict, and missing record test coverage.
 - [x] Add CI, collection contract, and required portfolio documentation.
 - [x] Validate browser workflow.
-- [ ] Publish public repository and record ledger entry.
+- [x] Publish public repository and record ledger entry.
